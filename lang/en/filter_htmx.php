@@ -25,4 +25,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['filtername'] = 'HTMX attribute stripper';
-$string['privacy:metadata'] = 'The HTMX filter plugin does not store any personal data.'; 
+$string['privacy:metadata'] = 'The HTMX filter plugin does not store any personal data.';
