@@ -26,4 +26,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->version  = 2025050700;
 $plugin->requires = 2024100700;  // Requires this Moodle version.
-$plugin->component = 'filter_htmx'; 
+$plugin->component = 'filter_htmx';
